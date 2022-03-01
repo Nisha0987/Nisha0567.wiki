@@ -1,0 +1,4 @@
+Two very different business analytics and data science require the collection of data, modeling/interpretation of that data, and projections.
+But there's a distinction: business analytics is often used to address well-defined business issues, with actual business data as the primary input.The term "[Business Analytics Course](https://youtu.be/B_gskHCjfRA)" has a very particular definition and role. Its goal is to gather data from your company, model/interpret it toward a business goal, and produce projections that may be applied by your employees.
+
+Data science, on the other hand, has a vague definition, with applications ranging from product suggestions to radioactive particle half-life prediction. The point is that "[Data Science Course](https://youtu.be/a5KmkeQ714k)" does not have to directly solve a business question.
